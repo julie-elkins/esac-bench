@@ -119,6 +119,11 @@ claiming a benchmark observation. See
 [`docs/harbor-dry-run-adapter.md`](docs/harbor-dry-run-adapter.md) and the
 provider-neutral [`docs/live-adapter-contract.md`](docs/live-adapter-contract.md).
 
+The offline [terminal-task versus ESAC comparison](docs/terminal-bench-esac-comparison.md)
+shows why a task-benchmark pass and an evidence-supported claim must remain
+separate. Its five cases are synthetic teaching controls, not Terminal-Bench
+results or native ESAC scores.
+
 The repository also contains a bounded live worker for one explicitly approved
 Harbor smoke. It is not a leaderboard adapter: it reports execution and
 evidence metadata, while native task correctness is evaluated separately from
